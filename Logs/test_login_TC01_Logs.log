@@ -1,0 +1,62 @@
+2026-04-25 17:25:26,518 : INFO : Test_Login : Test_Login : 64 : Test Case test_login_TC01 is Completed
+2026-04-25 17:25:42,547 : INFO : Test_Login : test_login_TC01 : 18 : Test Case test_login_TC01 Started
+2026-04-25 17:25:42,547 : INFO : Test_Login : test_login_TC01 : 19 : Opening Web browser and Navigating to Pratice Login Page
+2026-04-25 17:25:42,547 : INFO : Test_Login : test_login_TC01 : 22 : Finding Max Row number
+2026-04-25 17:25:42,557 : INFO : Test_Login : test_login_TC01 : 24 : Declaring Empty TestCase_Status_List 
+2026-04-25 17:25:42,557 : INFO : Test_Login : test_login_TC01 : 27 : Starting FOR LOOP for collecting Data(Row wise) from Excel File for different Test cases
+2026-04-25 17:25:44,473 : INFO : Test_Login : test_login_TC01 : 33 : Reading Username from Excel File for r = 2
+2026-04-25 17:25:44,480 : INFO : Test_Login : test_login_TC01 : 35 : Reading Password from Excel File for r = 2
+2026-04-25 17:25:44,485 : INFO : Test_Login : test_login_TC01 : 38 : Entering Username for r = 2
+2026-04-25 17:25:44,813 : INFO : Test_Login : test_login_TC01 : 40 : Entering Password for r = 2
+2026-04-25 17:25:44,944 : INFO : Test_Login : test_login_TC01 : 42 : Clicking Login Button for r = 2
+2026-04-25 17:25:46,670 : INFO : Test_Login : test_login_TC01 : 44 : Validating Login Status for r = 2
+2026-04-25 17:25:46,696 : INFO : Test_Login : test_login_TC01 : 47 : Actual Result for r = 2 --> Pass
+2026-04-25 17:25:46,703 : INFO : Test_Login : test_login_TC01 : 49 : Expected Result for r = 2 --> Pass
+2026-04-25 17:25:46,703 : INFO : Test_Login : test_login_TC01 : 52 : Both Actual Result and Expected Result are Pass
+2026-04-25 17:25:46,703 : INFO : Test_Login : test_login_TC01 : 53 : Updating TestCase_Status_List as PASS
+2026-04-25 17:25:46,703 : INFO : Test_Login : test_login_TC01 : 55 : Entering Actual Result in the Excel File as Pass for r = 2
+2026-04-25 17:25:48,416 : INFO : Test_Login : test_login_TC01 : 57 : Taking Pass Screenshot for r = 2
+2026-04-25 17:25:48,479 : INFO : Test_Login : test_login_TC01 : 60 : Taking Allure Pass Screenshot for r = 2
+2026-04-25 17:25:48,529 : INFO : Test_Login : test_login_TC01 : 63 : Logging Out for r = 2
+2026-04-25 17:25:52,497 : INFO : Test_Login : test_login_TC01 : 33 : Reading Username from Excel File for r = 3
+2026-04-25 17:25:53,782 : INFO : Test_Login : test_login_TC01 : 35 : Reading Password from Excel File for r = 3
+2026-04-25 17:25:53,791 : INFO : Test_Login : test_login_TC01 : 38 : Entering Username for r = 3
+2026-04-25 17:25:53,873 : INFO : Test_Login : test_login_TC01 : 40 : Entering Password for r = 3
+2026-04-25 17:25:54,015 : INFO : Test_Login : test_login_TC01 : 42 : Clicking Login Button for r = 3
+2026-04-25 17:25:56,139 : INFO : Test_Login : test_login_TC01 : 44 : Validating Login Status for r = 3
+2026-04-25 17:25:56,155 : INFO : Test_Login : test_login_TC01 : 47 : Actual Result for r = 3 --> Fail
+2026-04-25 17:25:56,167 : INFO : Test_Login : test_login_TC01 : 49 : Expected Result for r = 3 --> Fail
+2026-04-25 17:25:56,167 : INFO : Test_Login : test_login_TC01 : 68 : Both Actual Result and Expected Result are Fail
+2026-04-25 17:25:56,168 : INFO : Test_Login : test_login_TC01 : 69 : Updating TestCase_Status_List as PASS
+2026-04-25 17:25:56,168 : INFO : Test_Login : test_login_TC01 : 71 : Entering Actual Result in the Excel File as Fail for r = 3
+2026-04-25 17:25:56,272 : INFO : Test_Login : test_login_TC01 : 73 : Taking Pass Screenshot for r = 3
+2026-04-25 17:25:56,439 : INFO : Test_Login : test_login_TC01 : 76 : Taking Allure Pass Screenshot for r = 3
+2026-04-25 17:25:58,569 : INFO : Test_Login : test_login_TC01 : 33 : Reading Username from Excel File for r = 4
+2026-04-25 17:25:58,592 : INFO : Test_Login : test_login_TC01 : 35 : Reading Password from Excel File for r = 4
+2026-04-25 17:25:58,597 : INFO : Test_Login : test_login_TC01 : 38 : Entering Username for r = 4
+2026-04-25 17:25:58,679 : INFO : Test_Login : test_login_TC01 : 40 : Entering Password for r = 4
+2026-04-25 17:25:59,017 : INFO : Test_Login : test_login_TC01 : 42 : Clicking Login Button for r = 4
+2026-04-25 17:26:01,205 : INFO : Test_Login : test_login_TC01 : 44 : Validating Login Status for r = 4
+2026-04-25 17:26:01,220 : INFO : Test_Login : test_login_TC01 : 47 : Actual Result for r = 4 --> Fail
+2026-04-25 17:26:01,225 : INFO : Test_Login : test_login_TC01 : 49 : Expected Result for r = 4 --> Fail
+2026-04-25 17:26:01,225 : INFO : Test_Login : test_login_TC01 : 68 : Both Actual Result and Expected Result are Fail
+2026-04-25 17:26:01,225 : INFO : Test_Login : test_login_TC01 : 69 : Updating TestCase_Status_List as PASS
+2026-04-25 17:26:01,226 : INFO : Test_Login : test_login_TC01 : 71 : Entering Actual Result in the Excel File as Fail for r = 4
+2026-04-25 17:26:01,309 : INFO : Test_Login : test_login_TC01 : 73 : Taking Pass Screenshot for r = 4
+2026-04-25 17:26:01,378 : INFO : Test_Login : test_login_TC01 : 76 : Taking Allure Pass Screenshot for r = 4
+2026-04-25 17:26:03,365 : INFO : Test_Login : test_login_TC01 : 33 : Reading Username from Excel File for r = 5
+2026-04-25 17:26:03,428 : INFO : Test_Login : test_login_TC01 : 35 : Reading Password from Excel File for r = 5
+2026-04-25 17:26:03,439 : INFO : Test_Login : test_login_TC01 : 38 : Entering Username for r = 5
+2026-04-25 17:26:03,631 : INFO : Test_Login : test_login_TC01 : 40 : Entering Password for r = 5
+2026-04-25 17:26:03,726 : INFO : Test_Login : test_login_TC01 : 42 : Clicking Login Button for r = 5
+2026-04-25 17:26:05,754 : INFO : Test_Login : test_login_TC01 : 44 : Validating Login Status for r = 5
+2026-04-25 17:26:05,771 : INFO : Test_Login : test_login_TC01 : 47 : Actual Result for r = 5 --> Fail
+2026-04-25 17:26:05,777 : INFO : Test_Login : test_login_TC01 : 49 : Expected Result for r = 5 --> Fail
+2026-04-25 17:26:05,778 : INFO : Test_Login : test_login_TC01 : 68 : Both Actual Result and Expected Result are Fail
+2026-04-25 17:26:05,778 : INFO : Test_Login : test_login_TC01 : 69 : Updating TestCase_Status_List as PASS
+2026-04-25 17:26:05,778 : INFO : Test_Login : test_login_TC01 : 71 : Entering Actual Result in the Excel File as Fail for r = 5
+2026-04-25 17:26:05,805 : INFO : Test_Login : test_login_TC01 : 73 : Taking Pass Screenshot for r = 5
+2026-04-25 17:26:05,947 : INFO : Test_Login : test_login_TC01 : 76 : Taking Allure Pass Screenshot for r = 5
+2026-04-25 17:26:06,039 : INFO : Test_Login : test_login_TC01 : 92 : TestCase_Status_List['PASS', 'PASS', 'PASS', 'PASS']
+2026-04-25 17:26:06,040 : INFO : Test_Login : test_login_TC01 : 94 : End of FOR LOOP
+2026-04-25 17:26:06,040 : INFO : Test_Login : test_login_TC01 : 95 : Test Case test_login_TC01 Execution Completed
