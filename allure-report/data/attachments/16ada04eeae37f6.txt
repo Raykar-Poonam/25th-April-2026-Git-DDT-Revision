@@ -1,0 +1,10 @@
+INFO     Test_Login:Practice_Login_test__DDT_excel_test.py:18 Test Case test_login_TC01 Started
+INFO     Test_Login:Practice_Login_test__DDT_excel_test.py:19 Opening Web browser and Navigating to Pratice Login Page
+INFO     Test_Login:Practice_Login_test__DDT_excel_test.py:22 Finding Max Row number
+INFO     Test_Login:Practice_Login_test__DDT_excel_test.py:24 Declaring Empty TestCase_Status_List 
+INFO     Test_Login:Practice_Login_test__DDT_excel_test.py:27 Starting FOR LOOP for collecting Data(Row wise) from Excel File for different Test cases
+INFO     Test_Login:Practice_Login_test__DDT_excel_test.py:33 Reading Username from Excel File for r = 2
+INFO     Test_Login:Practice_Login_test__DDT_excel_test.py:35 Reading Password from Excel File for r = 2
+INFO     Test_Login:Practice_Login_test__DDT_excel_test.py:38 Entering Username for r = 2
+INFO     Test_Login:Practice_Login_test__DDT_excel_test.py:40 Entering Password for r = 2
+INFO     Test_Login:Practice_Login_test__DDT_excel_test.py:42 Clicking Login Button for r = 2
